@@ -27,6 +27,7 @@ nonisolated enum MeetingAppRegistry {
         "com.google.Chrome",
         "com.apple.Safari",
         "company.thebrowser.Browser",
+        "company.thebrowser.dia",
         "com.microsoft.edgemac",
         "com.brave.Browser",
     ]
@@ -95,6 +96,7 @@ nonisolated enum MeetingAppRegistry {
         "com.google.Chrome",
         "com.apple.Safari",
         "company.thebrowser.Browser",
+        "company.thebrowser.dia",
         "com.microsoft.edgemac",
         "com.brave.Browser",
         "org.mozilla.firefox",
